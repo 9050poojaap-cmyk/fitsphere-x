@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+/* Premium SaaS background + typography */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  color: rgb(226 232 240);
+  background:
+    radial-gradient(900px 540px at 18% 12%, rgba(99, 102, 241, 0.20), transparent 62%),
+    radial-gradient(820px 520px at 82% 10%, rgba(217, 70, 239, 0.14), transparent 60%),
+    radial-gradient(900px 520px at 55% 92%, rgba(34, 197, 94, 0.10), transparent 60%),
+    linear-gradient(180deg, rgba(2, 6, 23, 1) 0%, rgba(3, 7, 18, 1) 45%, rgba(2, 6, 23, 1) 100%);
+}
+
+/* subtle grid texture */
+.fx-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: radial-gradient(ellipse at 40% 30%, rgba(0, 0, 0, 1) 30%, rgba(0, 0, 0, 0) 70%);
+}
+
+/* micro animations */
+@keyframes fx-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fx-gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.fx-fade-up {
+  animation: fx-fade-up 420ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.fx-gradient-anim {
+  background-size: 200% 200%;
+  animation: fx-gradient-shift 2.6s ease infinite;
+}
+
+@keyframes fx-toast-in {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.98);
+  }
+  12% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.98);
+  }
+}
+
+@keyframes fx-toast-icon {
+  0% {
+    transform: scale(0.85) rotate(-10deg);
+    opacity: 0;
+  }
+  18% {
+    transform: scale(1.05) rotate(3deg);
+    opacity: 1;
+  }
+  55% {
+    transform: scale(1) rotate(0deg);
+  }
+  100% {
+    transform: scale(0.96);
+    opacity: 0.92;
+  }
+}
+
+.fx-toast {
+  animation: fx-toast-in 2.2s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.fx-toast-icon {
+  animation: fx-toast-icon 2.2s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
