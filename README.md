@@ -1,45 +1,46 @@
-# FitSphere X – Adaptive Gamified Fitness Intelligence Platform
+🏋️‍♀️ FitSphere X – Gamified Fitness Tracker
 
-Production-grade **MERN** SaaS fitness platform with:
-- Secure auth (JWT + bcrypt) and protected APIs
-- Health profile with BMI + calorie recommendations
-- Workout / diet / weight tracking
-- Duolingo-style gamification (streaks, XP/levels, achievements, missions)
-- Discipline score + behavior insights + adaptive missions
-- Analytics dashboard with charts + activity timeline
+FitSphere X is a full-stack MERN application that helps users track fitness activities, maintain healthy habits, and stay consistent using gamification and smart insights.
 
-## Repo layout
-- `backend/` Node.js + Express + MongoDB (Mongoose)
-- `frontend/` React + Tailwind + charts
+🔗 Live App: https://fitsphere-x-frontend.vercel.app
 
-## Local development
-### 1) Prereqs
-- Node.js 18+ (recommended 20+)
-- MongoDB running locally **or** a MongoDB Atlas connection string
+🚀 Features
+🔐 User Authentication (JWT)
+🧍 Health Profile (BMI & calorie recommendations)
+🏋️ Workout, Diet & Weight Tracking
+🔥 Streak system & XP-based leveling
+🎯 Missions & Achievements
+🧠 AI-style fitness suggestions
+📊 Analytics Dashboard with charts
+🎉 Gamified UI with animations & feedback
+🛠️ Tech Stack
+Frontend: React.js, Tailwind CSS, Recharts
+Backend: Node.js, Express.js
+Database: MongoDB
+Deployment: Vercel (Frontend), Render (Backend)
 
-### 2) Setup
-From repo root:
-```bash
+🌐 Links
+Frontend: https://fitsphere-x-frontend.vercel.app
+Backend: https://fitsphere-backend.onrender.com
+⚙️ Run Locally
+git clone https://github.com/9050poojaap-cmyk/fitsphere-x.git
+cd fitsphere-x
+Backend
+cd backend
 npm install
-```
-
-Create `backend/.env`:
-```bash
-MONGODB_URI=mongodb://127.0.0.1:27017/fitspherex
-JWT_SECRET=change-me-to-a-long-random-secret
-CLIENT_ORIGIN=http://localhost:5173
-PORT=5000
-```
-
-### 3) Run
-```bash
+npm start
+Frontend
+cd frontend
+npm install
 npm run dev
-```
 
-- API: `http://localhost:5000`
-- Web: `http://localhost:5173`
+⚠️ Note
 
-## Notes
-- This codebase follows a modular, service-oriented backend design and a dashboard-style React frontend.
-- Seed/demo data helpers can be added later if you want a “click-to-try” demo experience.
+Backend is hosted on free tier, so the first request may take a few seconds if the server is inactive.
 
+👩‍💻 Author
+
+Poojaa P
+Aspiring Full Stack Developer 🚀
+
+⭐ If you like this project, give it a star!
